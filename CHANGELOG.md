@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-17
+
+### Security
+
+- Update block-buffer to 0.12.1.
+
 ## [0.3.2] - 2026-12-08
 
 ### Changed
